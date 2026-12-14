@@ -24,7 +24,8 @@ h2{font-size:clamp(28px,3.6vw,40px);letter-spacing:-.01em;margin-bottom:28px}
 h3{font-size:19px;font-weight:700}
 p{margin:0 0 14px;max-width:68ch}
 nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:none}
+nav{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+nav .wrap{display:flex;align-items:center;gap:20px;padding-block:12px}
 nav b{font-weight:800;margin-right:auto;white-space:nowrap}
 nav .scroll{display:flex;gap:4px}
 nav .scroll a{text-decoration:none;color:var(--mute);font-weight:500;padding:10px 10px;border-radius:8px;white-space:nowrap}
@@ -130,14 +131,14 @@ footer .band{padding-block:22px}
       <text x="300" y="158" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="14" fill="#ffffff">ASP.NET Core API</text>
     </g>
     <!-- azure ad shield -->
-    <g transform="translate(408 132)">
+    <g transform="translate(440 132)">
       <path d="M22 0l22 8v16c0 16-10 26-22 32C10 50 0 40 0 24V8z" fill="#3b4a5a"/>
       <path d="M22 0l22 8v16c0 16-10 26-22 32z" fill="#53667a"/>
       <path d="M13 26l7 7 12-14" stroke="var(--y)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
       <text x="22" y="74" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="13" fill="#101418">Azure AD</text>
     </g>
     <!-- functions bolt -->
-    <g transform="translate(116 132)">
+    <g transform="translate(92 132)">
       <circle cx="24" cy="24" r="24" fill="#3b4a5a"/>
       <path d="M28 8L14 28h9l-4 14 15-21h-9z" fill="var(--y)"/>
       <text x="24" y="70" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="13" fill="#101418">Functions</text>
@@ -145,7 +146,7 @@ footer .band{padding-block:22px}
     <!-- connectors -->
     <path d="M300 172v58" stroke="#101418" stroke-width="3" stroke-dasharray="6 6" class="pulse"/>
     <path d="M300 300v38" stroke="#101418" stroke-width="3" stroke-dasharray="6 6"/>
-    <path d="M164 156h52M384 156h24" stroke="#101418" stroke-width="3"/>
+    <path d="M140 156h76M384 156h56" stroke="#101418" stroke-width="3"/>
     <!-- laptop -->
     <g>
       <ellipse cx="300" cy="312" rx="150" ry="8" fill="#101418" opacity=".15"/>
@@ -161,7 +162,7 @@ footer .band{padding-block:22px}
       <path d="M160 304h280l-14 12H174z" fill="#3b4a5a"/>
       <path d="M160 304h280v4H160z" fill="#53667a"/>
     </g>
-    <text x="300" y="196" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="13" fill="#101418">Angular and Blazor front end</text>
+    <rect x="196" y="182" width="208" height="20" rx="10" fill="#ffffff"/><text x="300" y="196" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="13" fill="#101418">Angular and Blazor front end</text>
     <!-- database -->
     <g transform="translate(262 336)">
       <path d="M0 12v44c0 7 17 12 38 12s38-5 38-12V12z" fill="url(#db)"/>
