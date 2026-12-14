@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ishara Rathnayaka portfolio</title>
-<meta name="claude:search" content="A one-page personal portfolio website for a full-stack .NET and Azure software engineer. Visitors read the profile, skills, career timeline, selected projects, education and contact links. White page with a warm yellow highlight band and an illustrated cloud architecture diagram, in the style of a developer résumé site.">
+<meta name="claude:search" content="A one-page personal portfolio website for a full-stack .NET and Azure software engineer. Visitors read the profile, skills, career timeline, selected projects, education and contact links. Clean page with a coloured highlight band and an illustrated cloud architecture diagram, in the style of a developer résumé site.">
 <meta name="description" content="Ishara Rathnayaka, full-stack .NET engineer in Birmingham, UK. C#, ASP.NET Core, Angular, Blazor, SQL Server and Microsoft Azure (AZ-204).">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--mute:light-dark(#4a5560,#a6b0ba);--line:light-dark(#e3e7eb,#262d35);--card:light-dark(#f5f7f9,#171d23);--y:#ffd84a;--yi:#101418;--slate:light-dark(#3b4a5a,#8fa3b8)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--mute:light-dark(#4a5560,#a6b0ba);--line:light-dark(#e3e7eb,#262d35);--card:light-dark(#f5f7f9,#171d23);--y:#0078d4;--yi:#ffffff;--h1:#d6ebfb;--h2:#9fd0f5;--slate:light-dark(#1f5f99,#7fb8ea);--dk:#0b1f3a}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
@@ -76,13 +76,13 @@ svg.art{width:100%;height:auto;display:block}
 .cert{margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;gap:16px;background:var(--card);border-radius:14px;padding:20px 22px}
 .cert b{font-size:18px}
 .cert span{color:var(--mute)}
-.contact{background:#101418;color:#eef1f4}
+.contact{background:var(--dk);color:#eef1f4}
 .contact h2{color:#fff}
 .contact p{color:#b7c0c9}
 .contact .btn{border-color:#eef1f4;color:#eef1f4}
-.contact .btn.p{background:var(--y);border-color:var(--y);color:#101418}
+.contact .btn.p{background:var(--y);border-color:var(--y);color:var(--yi)}
 .contact .addr{margin-top:16px;font-size:15px;color:#b7c0c9}
-footer{background:#101418;color:#8a95a0;font-size:14px;border-top:1px solid #262d35}
+footer{background:var(--dk);color:#8a95a0;font-size:14px;border-top:1px solid #262d35}
 footer .band{padding-block:22px}
 @media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.facts .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.pj,.ed{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.skills{grid-template-columns:minmax(0,1fr)}.tl li{grid-template-columns:minmax(0,1fr);gap:8px}.span div{grid-template-columns:minmax(0,1fr);gap:4px}.axis{margin-left:0}nav b{display:none}}
@@ -114,7 +114,7 @@ footer .band{padding-block:22px}
 
   <svg class="art" viewBox="0 0 560 440" role="img" aria-label="Illustration of a cloud application: an Angular and Blazor front end calls an ASP.NET Core API on Azure App Service, secured by Azure AD, backed by SQL Server and Azure Functions, shipped through an Azure DevOps pipeline">
     <defs>
-      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe98a"/><stop offset="1" stop-color="#ffd84a"/></linearGradient>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--h1)"/><stop offset="1" style="stop-color:var(--h2)"/></linearGradient>
       <linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d2630"/><stop offset="1" stop-color="#101418"/></linearGradient>
       <linearGradient id="db" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b4a5a"/><stop offset="1" stop-color="#53667a"/></linearGradient>
     </defs>
@@ -133,13 +133,13 @@ footer .band{padding-block:22px}
     <g transform="translate(408 132)">
       <path d="M22 0l22 8v16c0 16-10 26-22 32C10 50 0 40 0 24V8z" fill="#3b4a5a"/>
       <path d="M22 0l22 8v16c0 16-10 26-22 32z" fill="#53667a"/>
-      <path d="M13 26l7 7 12-14" stroke="#ffd84a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M13 26l7 7 12-14" stroke="var(--y)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
       <text x="22" y="74" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="13" fill="#101418">Azure AD</text>
     </g>
     <!-- functions bolt -->
     <g transform="translate(116 132)">
       <circle cx="24" cy="24" r="24" fill="#3b4a5a"/>
-      <path d="M28 8L14 28h9l-4 14 15-21h-9z" fill="#ffd84a"/>
+      <path d="M28 8L14 28h9l-4 14 15-21h-9z" fill="var(--y)"/>
       <text x="24" y="70" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="13" fill="#101418">Functions</text>
     </g>
     <!-- connectors -->
@@ -157,7 +157,7 @@ footer .band{padding-block:22px}
       <rect x="270" y="234" width="128" height="10" rx="3" fill="#101418"/>
       <rect x="270" y="250" width="100" height="8" rx="3" fill="#a6b0ba"/>
       <rect x="270" y="264" width="116" height="8" rx="3" fill="#a6b0ba"/>
-      <rect x="270" y="276" width="44" height="8" rx="3" fill="#ffd84a"/>
+      <rect x="270" y="276" width="44" height="8" rx="3" fill="var(--y)"/>
       <path d="M160 304h280l-14 12H174z" fill="#3b4a5a"/>
       <path d="M160 304h280v4H160z" fill="#53667a"/>
     </g>
