@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ishara Rathnayaka portfolio</title>
+<meta name="claude:search" content="A one-page personal portfolio website for a full-stack .NET and Azure software engineer. Visitors read the profile, skills, career timeline, selected projects, education and contact links. White page with a warm yellow highlight band and an illustrated cloud architecture diagram, in the style of a developer résumé site.">
+<meta name="description" content="Ishara Rathnayaka, full-stack .NET engineer in Birmingham, UK. C#, ASP.NET Core, Angular, Blazor, SQL Server and Microsoft Azure (AZ-204).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--mute:light-dark(#4a5560,#a6b0ba);--line:light-dark(#e3e7eb,#262d35);--card:light-dark(#f5f7f9,#171d23);--y:#ffd84a;--yi:#101418;--slate:light-dark(#3b4a5a,#8fa3b8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:800}
+h1{font-size:clamp(36px,5.4vw,54px);letter-spacing:-.02em}
+h2{font-size:clamp(28px,3.6vw,40px);letter-spacing:-.01em;margin-bottom:28px}
+h3{font-size:19px;font-weight:700}
+p{margin:0 0 14px;max-width:68ch}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:none}
+nav b{font-weight:800;margin-right:auto;white-space:nowrap}
+nav .scroll{display:flex;gap:4px}
+nav .scroll a{text-decoration:none;color:var(--mute);font-weight:500;padding:10px 10px;border-radius:8px;white-space:nowrap}
+nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--ink);background:var(--card)}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.role{font-size:clamp(18px,2vw,22px);color:var(--slate);font-weight:600;margin:14px 0 18px}
+.lead{font-size:17px;color:var(--mute)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid var(--ink)}
+.btn.p{background:var(--ink);color:var(--bg)}
+.btn:hover{transform:translateY(-1px)}
+.loc{margin-top:16px;font-size:15px;color:var(--mute)}
+svg.art{width:100%;height:auto;display:block}
+.facts{background:var(--y);color:var(--yi)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.facts strong{display:block;font-size:clamp(34px,4.4vw,50px);font-weight:800;line-height:1}
+.facts span{display:block;margin-top:8px;font-weight:600;font-size:15px}
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.sk{background:var(--card);border-radius:14px;padding:22px}
+.sk h3{margin-bottom:12px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:14px;font-weight:500}
+.alt{background:var(--card)}
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.tl li{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:28px;padding:26px 0;border-top:1px solid var(--line)}
+.tl li:first-child{border-top:0;padding-top:0}
+.when{font-weight:700;color:var(--slate);font-size:15px}
+.when em{display:block;font-style:normal;font-weight:500;color:var(--mute);margin-top:4px}
+.tl .co{color:var(--mute);font-weight:600;margin:4px 0 10px}
+.tl ul{margin:0 0 12px;padding-left:20px}
+.tl ul li{display:list-item;padding:0;border:0;margin-bottom:6px;grid-template-columns:none}
+.now{display:inline-block;background:var(--y);color:var(--yi);font-size:13px;font-weight:700;padding:2px 10px;border-radius:999px;margin-left:8px;vertical-align:middle}
+.stack-line{font-size:14px;color:var(--mute)}
+.span{display:grid;gap:10px;margin-bottom:36px}
+.span div{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:16px;align-items:center;font-size:14px}
+.bar{position:relative;height:26px;background:var(--line);border-radius:6px}
+.bar i{position:absolute;top:0;bottom:0;border-radius:6px;background:var(--slate)}
+.bar i.c{background:var(--y)}
+.axis{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-left:206px}
+.pj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.pj article{border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;background:var(--bg)}
+.pj .k{font-size:14px;font-weight:600;color:var(--slate);margin-bottom:8px}
+.pj p{color:var(--mute);flex:1}
+.ed{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.ed div{border-left:4px solid var(--y);padding:4px 0 4px 18px}
+.ed p{color:var(--mute);margin:6px 0 0;font-size:15px}
+.cert{margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;gap:16px;background:var(--card);border-radius:14px;padding:20px 22px}
+.cert b{font-size:18px}
+.cert span{color:var(--mute)}
+.contact{background:#101418;color:#eef1f4}
+.contact h2{color:#fff}
+.contact p{color:#b7c0c9}
+.contact .btn{border-color:#eef1f4;color:#eef1f4}
+.contact .btn.p{background:var(--y);border-color:var(--y);color:#101418}
+.contact .addr{margin-top:16px;font-size:15px;color:#b7c0c9}
+footer{background:#101418;color:#8a95a0;font-size:14px;border-top:1px solid #262d35}
+footer .band{padding-block:22px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.facts .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.pj,.ed{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.skills{grid-template-columns:minmax(0,1fr)}.tl li{grid-template-columns:minmax(0,1fr);gap:8px}.span div{grid-template-columns:minmax(0,1fr);gap:4px}.axis{margin-left:0}nav b{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}*{animation:none!important}}
+.pulse{animation:p 2.4s ease-in-out infinite}
+@keyframes p{50%{opacity:.35}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Sections"><div class="wrap">
+  <b>Ishara Rathnayaka</b>
+  <div class="scroll">
+    <a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  </div>
+</div></nav>
+
+<header class="band hero"><div class="wrap">
+  <div>
+    <h1>Ishara Rathnayaka</h1>
+    <div class="role">Full-stack .NET engineer building secure, cloud-native apps on Azure</div>
+    <p class="lead">Over 9 years of commercial experience designing, developing and deploying enterprise software with C#, ASP.NET Core, Angular, Blazor, SQL Server and Microsoft Azure, across the full lifecycle in Agile teams.</p>
+    <div class="cta">
+      <a class="btn p" href="#contact">Get in touch</a>
+      <a class="btn" href="https://www.linkedin.com/in/ishararathnayaka" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <div class="loc">Based in Birmingham, UK</div>
+  </div>
+
+  <svg class="art" viewBox="0 0 560 440" role="img" aria-label="Illustration of a cloud application: an Angular and Blazor front end calls an ASP.NET Core API on Azure App Service, secured by Azure AD, backed by SQL Server and Azure Functions, shipped through an Azure DevOps pipeline">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe98a"/><stop offset="1" stop-color="#ffd84a"/></linearGradient>
+      <linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d2630"/><stop offset="1" stop-color="#101418"/></linearGradient>
+      <linearGradient id="db" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b4a5a"/><stop offset="1" stop-color="#53667a"/></linearGradient>
+    </defs>
+    <rect x="0" y="0" width="560" height="440" rx="24" fill="url(#sky)"/>
+    <!-- cloud -->
+    <path d="M170 150c-6-44 34-76 74-66 14-34 62-48 96-24 30-18 78-4 86 36 40 2 64 40 46 74H160c-30-2-40-18-28-20 4-2 20-2 38 0z" fill="#ffffff"/>
+    <path d="M150 170h302c18 0 22 6 18 14H160c-14 0-18-8-10-14z" fill="#101418" opacity=".08"/>
+    <text x="300" y="118" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="800" font-size="17" fill="#101418">Microsoft Azure</text>
+    <!-- app service -->
+    <g>
+      <rect x="216" y="132" width="168" height="40" rx="10" fill="#101418"/>
+      <rect x="216" y="132" width="168" height="6" rx="3" fill="#53667a"/>
+      <text x="300" y="158" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="14" fill="#ffffff">ASP.NET Core API</text>
+    </g>
+    <!-- azure ad shield -->
+    <g transform="translate(408 132)">
+      <path d="M22 0l22 8v16c0 16-10 26-22 32C10 50 0 40 0 24V8z" fill="#3b4a5a"/>
+      <path d="M22 0l22 8v16c0 16-10 26-22 32z" fill="#53667a"/>
+      <path d="M13 26l7 7 12-14" stroke="#ffd84a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="22" y="74" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="13" fill="#101418">Azure AD</text>
+    </g>
+    <!-- functions bolt -->
+    <g transform="translate(116 132)">
+      <circle cx="24" cy="24" r="24" fill="#3b4a5a"/>
+      <path d="M28 8L14 28h9l-4 14 15-21h-9z" fill="#ffd84a"/>
+      <text x="24" y="70" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="13" fill="#101418">Functions</text>
+    </g>
+    <!-- connectors -->
+    <path d="M300 172v58" stroke="#101418" stroke-width="3" stroke-dasharray="6 6" class="pulse"/>
+    <path d="M300 300v38" stroke="#101418" stroke-width="3" stroke-dasharray="6 6"/>
+    <path d="M164 156h52M384 156h24" stroke="#101418" stroke-width="3"/>
+    <!-- laptop -->
+    <g>
+      <ellipse cx="300" cy="312" rx="150" ry="8" fill="#101418" opacity=".15"/>
+      <rect x="180" y="200" width="240" height="104" rx="10" fill="url(#scr)"/>
+      <rect x="192" y="212" width="216" height="80" rx="4" fill="#f5f7f9"/>
+      <rect x="192" y="212" width="216" height="14" rx="4" fill="#dfe5ea"/>
+      <circle cx="200" cy="219" r="3" fill="#ff5f57"/><circle cx="210" cy="219" r="3" fill="#febc2e"/><circle cx="220" cy="219" r="3" fill="#28c840"/>
+      <rect x="202" y="234" width="60" height="50" rx="4" fill="#3b4a5a"/>
+      <rect x="270" y="234" width="128" height="10" rx="3" fill="#101418"/>
+      <rect x="270" y="250" width="100" height="8" rx="3" fill="#a6b0ba"/>
+      <rect x="270" y="264" width="116" height="8" rx="3" fill="#a6b0ba"/>
+      <rect x="270" y="276" width="44" height="8" rx="3" fill="#ffd84a"/>
+      <path d="M160 304h280l-14 12H174z" fill="#3b4a5a"/>
+      <path d="M160 304h280v4H160z" fill="#53667a"/>
+    </g>
+    <text x="300" y="196" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="13" fill="#101418">Angular and Blazor front end</text>
+    <!-- database -->
+    <g transform="translate(262 336)">
+      <path d="M0 12v44c0 7 17 12 38 12s38-5 38-12V12z" fill="url(#db)"/>
+      <ellipse cx="38" cy="12" rx="38" ry="12" fill="#8fa3b8"/>
+      <path d="M0 32c0 7 17 12 38 12s38-5 38-12" stroke="#101418" stroke-opacity=".25" stroke-width="2" fill="none"/>
+      <text x="96" y="42" font-family="Manrope,sans-serif" font-weight="700" font-size="13" fill="#101418">SQL Server</text>
+    </g>
+    <!-- pipeline -->
+    <g transform="translate(36 384)">
+      <text x="0" y="-12" font-family="Manrope,sans-serif" font-weight="700" font-size="13" fill="#101418">Azure DevOps CI/CD</text>
+      <rect x="0" y="0" width="34" height="18" rx="9" fill="#101418"/><text x="17" y="13" text-anchor="middle" font-family="Manrope,sans-serif" font-size="10" font-weight="700" fill="#fff">build</text>
+      <path d="M36 9h12" stroke="#101418" stroke-width="2"/>
+      <rect x="50" y="0" width="34" height="18" rx="9" fill="#101418"/><text x="67" y="13" text-anchor="middle" font-family="Manrope,sans-serif" font-size="10" font-weight="700" fill="#fff">test</text>
+      <path d="M86 9h12" stroke="#101418" stroke-width="2"/>
+      <rect x="100" y="0" width="44" height="18" rx="9" fill="#ffffff" stroke="#101418" stroke-width="2"/><text x="122" y="13" text-anchor="middle" font-family="Manrope,sans-serif" font-size="10" font-weight="700" fill="#101418">deploy</text>
+    </g>
+  </svg>
+</div></header>
+
+<section class="band facts" aria-label="Key facts"><div class="wrap">
+  <div><strong>9+ years</strong><span>Commercial software engineering</span></div>
+  <div><strong>AZ-204</strong><span>Microsoft Certified Azure Developer Associate</span></div>
+  <div><strong>First Class</strong><span>BSc (Hons) Software Engineering</span></div>
+  <div><strong>MSc</strong><span>Technology Project Management</span></div>
+</div></section>
+
+<section class="band" id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="skills" id="sk"></div>
+</div></section>
+
+<section class="band alt" id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="span" id="span" aria-label="Career timeline"></div>
+  <div class="axis" aria-hidden="true"><span>2017</span><span>2019</span><span>2021</span><span>2023</span><span>2025</span><span>Now</span></div>
+  <div style="height:36px"></div>
+  <ol class="tl" id="tl"></ol>
+</div></section>
+
+<section class="band" id="projects"><div class="wrap">
+  <h2>Selected projects</h2>
+  <div class="pj" id="pj"></div>
+</div></section>
+
+<section class="band alt" id="education"><div class="wrap">
+  <h2>Education and certification</h2>
+  <div class="ed">
+    <div><h3>MSc Technology Project Management</h3><p>Cardiff Metropolitan University, UK · 2022 to 2023</p></div>
+    <div><h3>BSc (Hons) Software Engineering, First Class</h3><p>ICBT Campus, affiliated with Cardiff Metropolitan University · 2017 to 2018</p></div>
+    <div><h3>HND Computing and Software Engineering</h3><p>ICBT Campus, Sri Lanka · 2015 to 2017</p></div>
+  </div>
+  <div class="cert"><b>Microsoft Certified: Azure Developer Associate (AZ-204)</b><span>Issued January 2026</span></div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+  <h2>Let's talk</h2>
+  <p>Open to conversations about .NET, Angular and Azure engineering roles and projects. The quickest way to reach me is LinkedIn or email.</p>
+  <div class="cta">
+    <a class="btn p" href="mailto:ishararathnayaka2024@gmail.com">Email me</a>
+    <a class="btn" href="https://www.linkedin.com/in/ishararathnayaka" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+  <div class="addr">ishararathnayaka2024@gmail.com · Birmingham, UK</div>
+</div></section>
+
+<footer><div class="band"><div class="wrap">© <span id="yr">2026</span> Ishara Rathnayaka</div></div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const skills=[
+  ['Backend and APIs',['C#','.NET 6 / 8 / 10','ASP.NET Core','Web API','MVC','RESTful API design','EF Core','EF6','Dapper','xUnit','MSTest','Moq']],
+  ['Frontend',['Angular (5 to 20)','Blazor','TypeScript','JavaScript','HTML5','CSS / SCSS','Bootstrap']],
+  ['Cloud and DevOps',['Azure App Service','Azure Functions','Azure AD','App Registrations','Azure DevOps CI/CD','Docker','OAuth 2.0','OpenID Connect','JWT']],
+  ['Data and tooling',['SQL Server 2017 to 2022','MongoDB','Git','GitLab','Jira','SonarQube / SonarCloud','Agile / Scrum','Claude Code']]
+];
+document.getElementById('sk').innerHTML=skills.map(([h,t])=>`<div class="sk"><h3>${esc(h)}</h3><div class="tags">${t.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
+
+const jobs=[
+  {t:'Software Engineer (Full Stack .NET / Angular / Azure)',c:'Hooper Media, UK',w:'May 2026 to present',s:2026.33,e:2027,now:1,
+   b:['Build end-to-end features for Hooper, an enterprise royalty and residual management platform, with ASP.NET Core 8, Angular 20, SQL Server, Docker and Azure App Service.','Build financial and compliance reports, optimise SQL queries and improve application performance.','Develop high-volume data import pipelines with caching, validation and bulk processing.','Implement role-based access control, field-level permissions and security configuration.','Work in Agile teams with Azure DevOps CI/CD and AI-assisted development tools such as Claude Code.'],
+   k:'C#, ASP.NET Core 8, Angular 20, SQL Server, EF6, EF Core, Docker, Azure App Service, MSTest, Moq'},
+  {t:'Software Developer (.NET and Azure)',c:'Cardiff Metropolitan University, UK',w:'June 2024 to May 2026',s:2024.42,e:2026.33,
+   b:['Designed and built cloud-native .NET 8/10 applications on Azure App Service for university-wide systems.','Implemented authentication and authorisation with Azure AD, OAuth 2.0, OpenID Connect and JWT.','Built and maintained Azure DevOps CI/CD pipelines for automated build, test and deployment.','Raised code quality through SonarQube analysis and peer code review.'],
+   k:'C#, .NET 8/10, Blazor, SQL Server, Azure App Service, Azure Functions, Azure AD, Azure DevOps, SonarQube'},
+  {t:'Senior Software Engineer (Full Stack .NET / Angular / Azure)',c:'QualitApps Asia, Sri Lanka',w:'Oct 2020 to June 2024',s:2020.75,e:2024.42,
+   b:['Designed and delivered scalable web applications for European clients with .NET Core, Angular and Azure DevOps.','Worked on several projects and stacks in parallel as a senior full-stack developer.','Improved performance, security and maintainability through structured code reviews.'],
+   k:'C#, .NET 5/6, ASP.NET Core, EF Core, SQL Server, Angular 15/17, Azure DevOps, Jira, SonarQube'},
+  {t:'Software Engineer',c:'QualitApps Asia, Sri Lanka',w:'Apr 2019 to Oct 2020',s:2019.25,e:2020.75,
+   b:['Developed and enhanced full-stack applications across several business domains.','Delivered REST APIs and Angular front ends integrated with SQL and NoSQL databases.'],
+   k:'C#, .NET Core, MVC, EF Core, SQL Server, Angular 5/6, Azure DevOps'},
+  {t:'Associate Software Engineer',c:'Fintechnology Asia Pacific Lanka, Sri Lanka',w:'Nov 2017 to Mar 2019',s:2017.83,e:2019.25,
+   b:['Contributed to system analysis and application development from client requirements.','Worked across backend APIs and front-end components.'],
+   k:'C#, .NET Core, ASP.NET MVC, Dapper, SQL Server, Angular 5/6, Knockout.js, jQuery'}
+];
+const A=2017.5,Z=2027,pct=v=>((v-A)/(Z-A)*100).toFixed(2);
+document.getElementById('span').innerHTML=jobs.map(j=>`<div><span>${esc(j.c)}</span><div class="bar" title="${esc(j.w)}"><i class="${j.now?'c':''}" style="left:${pct(j.s)}%;width:${(pct(j.e)-pct(j.s)).toFixed(2)}%"></i></div></div>`).join('');
+document.getElementById('tl').innerHTML=jobs.map(j=>`<li><div class="when">${esc(j.w)}</div><div><h3>${esc(j.t)}${j.now?'<span class="now">Current</span>':''}</h3><div class="co">${esc(j.c)}</div><ul>${j.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="stack-line">${esc(j.k)}</div></div></li>`).join('');
+
+const projects=[
+  ['Cardiff Metropolitan University','Support To Study Portal','Azure-hosted .NET application that handles late and deferred student submissions together with Personal Academic Tutors.','C#, .NET 8, Blazor, SQL Server, Azure App Service, Azure AD, Azure DevOps, SonarQube'],
+  ['Cardiff Metropolitan University','Student Payment','Secure Azure-based platform where students pay tuition and accommodation fees and view their transaction history.','C#, .NET 8, Blazor, SQL Server, Azure App Service, Azure Functions, Azure AD, Azure DevOps'],
+  ['European clients','Dental Laboratories Management System','Large-scale system for dental laboratories in Spain covering finance, operations, reporting, production and HR.','C#, ASP.NET Core Web API, SQL Server, Angular 17, Azure DevOps, Jira']
+];
+document.getElementById('pj').innerHTML=projects.map(([k,t,d,s])=>`<article><div class="k">${esc(k)}</div><h3>${esc(t)}</h3><p style="margin-top:10px">${esc(d)}</p><div class="stack-line">${esc(s)}</div></article>`).join('');
+
+document.getElementById('yr').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
